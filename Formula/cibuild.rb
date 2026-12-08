@@ -1,15 +1,15 @@
 class Cibuild < Formula
   desc "CI Build — local pipeline orchestration for Android/iOS"
   homepage "https://github.com/invarnhq/cibuild"
-  version "3.3.8"
+  version "3.3.9"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/invarnhq/cibuild/releases/download/v#{version}/cibuild-macos-arm64.tar.gz"
-      sha256 "4b786216fdf9417fd408ad308c41c9a1229c38ff986530a956a24bfac37f837f"
+      sha256 "a26a28982a86746cdbfae694e41f172c908ebfa80d88e4cb245e2b1905328998"
     else
       url "https://github.com/invarnhq/cibuild/releases/download/v#{version}/cibuild-macos-x64.tar.gz"
-      sha256 "a1e2c7ff196f342dbe8ba9b020d9d4b4d697ba6846851a2e00e8bc16225c2f23"
+      sha256 "ad2c224b9b4c3ad289c4d784aea4794a514e8524c2a5f02c1c6e9f3ca224bbc1"
     end
   end
 
